@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-27T12:01:19Z",
+ "updated": "2026-11-29T01:33:00Z",
  "memes": [
+  {
+   "title": "Eh ben super ça",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/11/meme-acces-prod-agent-ia-videur.jpg",
+   "url": "https://lesjoiesducode.fr/meme-acces-prod-agent-ia-videur-developpeur",
+   "alt": "Un videur barre la porte au dev senior qui demande l'accès en lecture aux logs de prod, puis l'ouvre à l'agent IA qui demande les droits d'admin.",
+   "boss": false
+  },
   {
    "title": "Très clair",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/11/meme-ticket-urgent-description-vide-kung-fu-panda.jpg",
@@ -691,13 +698,6 @@
    "title": "C'est très efficace !",
    "image": "https://lesjoiesducode.fr/content/052/scoobydoo-singleton-variables-globales.jpg",
    "url": "https://lesjoiesducode.fr/scoobydoo-singleton-variables-globales-meme-developpeur",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "C'est rien il s'est juste un peu emballé",
-   "image": "https://lesjoiesducode.fr/content/052/ligne-code-ide-wtf-ok-tweet.png",
-   "url": "https://lesjoiesducode.fr/ligne-code-ide-wtf-ok-tweet",
    "alt": "",
    "boss": false
   },
