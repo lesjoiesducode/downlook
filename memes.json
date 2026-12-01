@@ -1,6 +1,13 @@
 {
- "updated": "2026-11-29T01:33:00Z",
+ "updated": "2026-12-01T11:09:22Z",
  "memes": [
+  {
+   "title": "Human in the loop",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/11/meme-claude-autoriser-une-fois-woman-yelling-cat.jpg",
+   "url": "https://lesjoiesducode.fr/meme-claude-autoriser-une-fois-woman-yelling-cat-developpeur",
+   "alt": "Meme Woman yelling at cat : le dev crie sur Claude qui n'a pas fini, alors que Claude attend depuis 1h qu'il clique sur Autoriser une fois.",
+   "boss": false
+  },
   {
    "title": "Eh ben super ça",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/11/meme-acces-prod-agent-ia-videur.jpg",
@@ -691,13 +698,6 @@
    "title": "Voilà c'est ça qu'on veut",
    "image": "https://lesjoiesducode.fr/content/052/bayrou-49-3-MEP-vendredi.jpg",
    "url": "https://lesjoiesducode.fr/bayrou-49-3-mep-vendredi-developpeur",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "C'est très efficace !",
-   "image": "https://lesjoiesducode.fr/content/052/scoobydoo-singleton-variables-globales.jpg",
-   "url": "https://lesjoiesducode.fr/scoobydoo-singleton-variables-globales-meme-developpeur",
    "alt": "",
    "boss": false
   },
