@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-01T11:09:22Z",
+ "updated": "2026-12-02T09:03:23Z",
  "memes": [
+  {
+   "title": "Jeu de données",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-utilisateurs-test-gta-6-mysql.jpg",
+   "url": "https://lesjoiesducode.fr/meme-utilisateurs-test-gta-6-mysql-developpeur",
+   "alt": "Terminal MySQL affichant une table d'utilisateurs de test aux noms des personnages de GTA 6, créés depuis le 19 novembre",
+   "boss": false
+  },
   {
    "title": "Human in the loop",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/11/meme-claude-autoriser-une-fois-woman-yelling-cat.jpg",
@@ -691,13 +698,6 @@
    "title": "Bonjour",
    "image": "https://lesjoiesducode.fr/content/052/mep-vendredi-trump-order.jpg",
    "url": "https://lesjoiesducode.fr/mep-vendredi-trump-order",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "Voilà c'est ça qu'on veut",
-   "image": "https://lesjoiesducode.fr/content/052/bayrou-49-3-MEP-vendredi.jpg",
-   "url": "https://lesjoiesducode.fr/bayrou-49-3-mep-vendredi-developpeur",
    "alt": "",
    "boss": false
   },
