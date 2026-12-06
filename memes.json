@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T09:03:23Z",
+ "updated": "2026-12-06T19:32:07Z",
  "memes": [
+  {
+   "title": "Mode dégradé",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-limite-hebdo-opus-sonnet-haiku.jpg",
+   "url": "https://lesjoiesducode.fr/meme-limite-hebdo-claude-opus-sonnet-haiku-developpeur",
+   "alt": "Plus la limite hebdo de Claude approche, plus on passe d'Opus en Gigachad à Sonnet en Mr. Incredible puis à Haiku en Bob l'éponge préhistorique.",
+   "boss": false
+  },
+  {
+   "title": "Pas de geste brusque",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-serveur-intouchable-kubernetes-indiana-jones.jpg",
+   "url": "https://lesjoiesducode.fr/meme-serveur-intouchable-kubernetes-indiana-jones-developpeur",
+   "alt": "Meme Indiana Jones : l'équipe DevOps échange le serveur que personne n'ose toucher contre un cluster Kubernetes, comme l'idole contre le sac de sable.",
+   "boss": false
+  },
   {
    "title": "Jeu de données",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-utilisateurs-test-gta-6-mysql.jpg",
@@ -684,20 +698,6 @@
    "title": "MONTOYA POR FAVOR",
    "image": "https://lesjoiesducode.fr/content/052/variable-ide-montoya-por-favor.jpg",
    "url": "https://lesjoiesducode.fr/variable-ide-montoya-por-favor-meme-developpeur",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "En fait c'était plus joli dans ma tête",
-   "image": "https://lesjoiesducode.fr/content/052/javascript-projet-thinking-vs-doing.jpg",
-   "url": "https://lesjoiesducode.fr/javascript-meme-projet-thinking-vs-doing",
-   "alt": "Une petite fille pensive et souriante : 'Quand je pense à tout ce que je vais pouvoir faire avec JavaScript dans mon projet', une petite fille en train de pleurer pendant qu'elle colorie : 'Quand j'ai",
-   "boss": false
-  },
-  {
-   "title": "Bonjour",
-   "image": "https://lesjoiesducode.fr/content/052/mep-vendredi-trump-order.jpg",
-   "url": "https://lesjoiesducode.fr/mep-vendredi-trump-order",
    "alt": "",
    "boss": false
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:02:36Z",
+ "updated": "2026-12-06T19:31:27Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -7,7 +7,7 @@
    "company": "Winamax",
    "city": "Paris",
    "url": "https://lesjoiesducode.fr/emploi/tech-lead-infra-sre-winamax-paris-380",
-   "validThrough": "2026-12-03T23:59:59+00:00",
+   "validThrough": null,
    "tier": 1,
    "featured": true
   },
@@ -68,49 +68,25 @@
    "tier": 2
   },
   {
-   "title": "Stage - Automatisation des tests de validation fonctionnels pour nos algorithmes C++",
-   "company": "Michelin",
-   "city": "Clermont-Ferrand",
-   "url": "https://lesjoiesducode.fr/emploi/stage-automatisation-des-tests-de-validation-fonctionnels-pour-nos-1302",
-   "validThrough": "2026-12-05T23:59:59+00:00",
-   "tier": 3
-  },
-  {
-   "title": "Stagiaire - Automatisation de l’administration Microsoft 365",
-   "company": "Michelin",
-   "city": "Clermont-Ferrand",
-   "url": "https://lesjoiesducode.fr/emploi/stagiaire-automatisation-de-l-administration-microsoft-365-michelin-1301",
-   "validThrough": "2026-12-05T23:59:59+00:00",
-   "tier": 3
-  },
-  {
-   "title": "Site Reliability Engineer - Compute",
+   "title": "Software Developer",
    "company": "OVHcloud",
-   "city": "Lyon",
-   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-compute-ovhcloud-roubaix-1400",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/software-developer-ovhcloud-paris-1395",
    "validThrough": null,
    "tier": 4
   },
   {
    "title": "Senior Platform Engineer / SRE - OpenStack",
    "company": "OVHcloud",
-   "city": "Croix",
-   "url": "https://lesjoiesducode.fr/emploi/senior-platform-engineer-sre-openstack-ovhcloud-croix-1394",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Developer",
-   "company": "OVHcloud",
    "city": "Cesson-Sévigné",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-ovhcloud-paris-1395",
+   "url": "https://lesjoiesducode.fr/emploi/senior-platform-engineer-sre-openstack-ovhcloud-croix-1394",
    "validThrough": null,
    "tier": 4
   },
   {
    "title": "Site Reliability Engineer - Object Storage",
    "company": "OVHcloud",
-   "city": "Cesson-Sévigné",
+   "city": "Toulouse",
    "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-object-storage-ovhcloud-paris-1392",
    "validThrough": null,
    "tier": 4
@@ -118,7 +94,7 @@
   {
    "title": "Product Manager IAM & Developer Experience",
    "company": "OVHcloud",
-   "city": "Lyon",
+   "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/product-manager-iam-developer-experience-ovhcloud-cesson-sevigne-1390",
    "validThrough": null,
    "tier": 4
@@ -126,7 +102,7 @@
   {
    "title": "Développeur Fullstack - CRM & AI Solutions",
    "company": "OVHcloud",
-   "city": "Cesson-Sévigné",
+   "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/developpeur-fullstack-crm-ai-solutions-ovhcloud-lyon-1387",
    "validThrough": null,
    "tier": 4
@@ -134,7 +110,7 @@
   {
    "title": "SRE Telephony & Agentic Automation",
    "company": "OVHcloud",
-   "city": "Brest",
+   "city": "Paris",
    "url": "https://lesjoiesducode.fr/emploi/sre-telephony-agentic-automation-ovhcloud-toulouse-1388",
    "validThrough": null,
    "tier": 4
@@ -148,17 +124,9 @@
    "tier": 4
   },
   {
-   "title": "SRE Messagerie / Zimbra",
-   "company": "OVHcloud",
-   "city": "Brest",
-   "url": "https://lesjoiesducode.fr/emploi/sre-messagerie-zimbra-ovhcloud-cesson-sevigne-1381",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
    "title": "Site Reliability Engineer - Network Public Cloud",
    "company": "OVHcloud",
-   "city": "Lyon",
+   "city": "Roubaix",
    "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-network-public-cloud-ovhcloud-cesson-sevigne-1376",
    "validThrough": null,
    "tier": 4
@@ -174,40 +142,136 @@
   {
    "title": "Fullstack Engineer - Public Cloud",
    "company": "OVHcloud",
-   "city": "Lyon",
+   "city": "Roubaix",
    "url": "https://lesjoiesducode.fr/emploi/fullstack-engineer-public-cloud-ovhcloud-nantes-1365",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Developer",
-   "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-ovhcloud-lyon-1362",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Developer - Data Security",
-   "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-data-security-ovhcloud-bordeaux-1358",
    "validThrough": null,
    "tier": 4
   },
   {
    "title": "Senior Développeur Back-end IAM",
    "company": "OVHcloud",
-   "city": "Cesson-Sévigné",
+   "city": "Brest",
    "url": "https://lesjoiesducode.fr/emploi/senior-developpeur-back-end-iam-ovhcloud-brest-1360",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Developer - Data Security",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/software-developer-data-security-ovhcloud-bordeaux-1358",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Senior Développeur Go / API Platform",
+   "company": "OVHcloud",
+   "city": "Brest",
+   "url": "https://lesjoiesducode.fr/emploi/senior-developpeur-go-api-platform-ovhcloud-cesson-sevigne-1356",
    "validThrough": null,
    "tier": 4
   },
   {
    "title": "Technical Community Engineer",
    "company": "OVHcloud",
-   "city": "Brest",
+   "city": "Nantes",
    "url": "https://lesjoiesducode.fr/emploi/technical-community-engineer-ovhcloud-lyon-1402",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Brest",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-paris-1409",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Brest",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-brest-1410",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer Senior - Network Orchestration",
+   "company": "OVHcloud",
+   "city": "Cesson-Sévigné",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-senior-network-orchestration-ovhcloud-cesson-sevigne-1407",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Site Reliability Engineer - Compute",
+   "company": "OVHcloud",
+   "city": "Nantes",
+   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-compute-ovhcloud-roubaix-1400",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Developer - Content Factory",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/software-developer-content-factory-ovhcloud-bordeaux-1397",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Data Engineer",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/data-engineer-ovhcloud-lyon-1370",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Developer",
+   "company": "OVHcloud",
+   "city": "Lyon",
+   "url": "https://lesjoiesducode.fr/emploi/software-developer-ovhcloud-lyon-1362",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1413",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1412",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1411",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Toulouse",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-toulouse-1408",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "SRE Messagerie / Zimbra",
+   "company": "OVHcloud",
+   "city": "Brest",
+   "url": "https://lesjoiesducode.fr/emploi/sre-messagerie-zimbra-ovhcloud-cesson-sevigne-1381",
    "validThrough": null,
    "tier": 4
   },
@@ -244,26 +308,10 @@
    "tier": 4
   },
   {
-   "title": "Stage - Site Reliability Engineer",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/stage-site-reliability-engineer-ovhcloud-bordeaux-1385",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
    "title": "Développeur Golang - Paiement & Anti-Fraud",
    "company": "OVHcloud",
    "city": "Roubaix",
    "url": "https://lesjoiesducode.fr/emploi/developpeur-golang-paiement-anti-fraud-ovhcloud-roubaix-1386",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Developer - Content Factory",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-content-factory-ovhcloud-bordeaux-1397",
    "validThrough": null,
    "tier": 4
   },
@@ -288,14 +336,6 @@
    "company": "OVHcloud",
    "city": "Paris",
    "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineering-ovhcloud-paris-1369",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Data Engineer",
-   "company": "OVHcloud",
-   "city": "Lyon",
-   "url": "https://lesjoiesducode.fr/emploi/data-engineer-ovhcloud-lyon-1370",
    "validThrough": null,
    "tier": 4
   },
