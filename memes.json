@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-06T19:32:07Z",
+ "updated": "2026-12-10T10:32:38Z",
  "memes": [
+  {
+   "title": "Il avait toute ma confiance pourtant",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-claude-prod-down-wtf.jpg",
+   "url": "https://lesjoiesducode.fr/meme-claude-prod-down-wtf-developpeur",
+   "alt": "Meme : Claude annonce que tout est corrigé et en prod, la prod tombe, et le dev se prend la tête à deux mains.",
+   "boss": false
+  },
+  {
+   "title": "Prêts pour le round 2 ?",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-annee-2026-2027-undertaker-aj-styles.jpg",
+   "url": "https://lesjoiesducode.fr/meme-annee-2026-2027-undertaker-aj-styles-developpeur",
+   "alt": "Meme : l'Undertaker 2026 a mis les développeurs KO, et l'Undertaker 2027 surgit déjà derrière AJ Styles qui rigole.",
+   "boss": false
+  },
   {
    "title": "Mode dégradé",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-limite-hebdo-opus-sonnet-haiku.jpg",
@@ -684,20 +698,6 @@
    "title": "C'est une bonne foutue question ça",
    "image": "https://lesjoiesducode.fr/content/052/marche-sur-mon-poste-client-harold.jpg",
    "url": "https://lesjoiesducode.fr/marche-sur-mon-poste-client-harold-meme-developpeur",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "Juste non.",
-   "image": "https://lesjoiesducode.fr/content/052/developpeur-comics-tu-peux-non.jpg",
-   "url": "https://lesjoiesducode.fr/developpeur-comics-tu-peux-non",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "MONTOYA POR FAVOR",
-   "image": "https://lesjoiesducode.fr/content/052/variable-ide-montoya-por-favor.jpg",
-   "url": "https://lesjoiesducode.fr/variable-ide-montoya-por-favor-meme-developpeur",
    "alt": "",
    "boss": false
   },
