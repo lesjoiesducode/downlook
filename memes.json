@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-10T10:32:38Z",
+ "updated": "2026-12-13T16:34:37Z",
  "memes": [
+  {
+   "title": "Tout est sous contrôle",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-page-maintenance-panne-prod-naked-gun.jpg",
+   "url": "https://lesjoiesducode.fr/meme-page-maintenance-panne-prod-naked-gun-developpeur",
+   "alt": "Leslie Nielsen bras levés devant un immeuble en flammes, la prod, sous-titré par la page de maintenance qui annonce de légères perturbations",
+   "boss": false
+  },
   {
    "title": "Il avait toute ma confiance pourtant",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-claude-prod-down-wtf.jpg",
@@ -691,13 +698,6 @@
    "title": "npm install",
    "image": "https://lesjoiesducode.fr/content/052/node_modules-olive-js.jpg",
    "url": "https://lesjoiesducode.fr/meme-node-modules-javascript-npm-install-huile-olive",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "C'est une bonne foutue question ça",
-   "image": "https://lesjoiesducode.fr/content/052/marche-sur-mon-poste-client-harold.jpg",
-   "url": "https://lesjoiesducode.fr/marche-sur-mon-poste-client-harold-meme-developpeur",
    "alt": "",
    "boss": false
   },
