@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:33:51Z",
+ "updated": "2026-12-16T10:09:07Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -12,18 +12,26 @@
    "featured": true
   },
   {
-   "title": "Développeur Full-Stack - Team Operator",
-   "company": "Winamax",
-   "city": "Paris",
-   "url": "https://lesjoiesducode.fr/emploi/developpeur-full-stack-team-operator-winamax-paris-1417",
-   "validThrough": null,
-   "tier": 1
-  },
-  {
    "title": "Senior ML / AI Engineer - Team Data",
    "company": "Winamax",
    "city": "Paris",
    "url": "https://lesjoiesducode.fr/emploi/senior-ml-ai-engineer-team-data-winamax-paris-379",
+   "validThrough": "2027-01-13T23:59:59+00:00",
+   "tier": 1
+  },
+  {
+   "title": "STAGE Fullstack - Moteur d'agrégation de statistiques joueur",
+   "company": "Winamax",
+   "city": "France",
+   "url": "https://lesjoiesducode.fr/emploi/stage-fullstack-moteur-d-agregation-de-statistiques-joueur-winamax-1438",
+   "validThrough": null,
+   "tier": 1
+  },
+  {
+   "title": "Développeur Full-Stack - Team Operator",
+   "company": "Winamax",
+   "city": "Paris",
+   "url": "https://lesjoiesducode.fr/emploi/developpeur-full-stack-team-operator-winamax-paris-1417",
    "validThrough": null,
    "tier": 1
   },
@@ -66,6 +74,38 @@
    "url": "https://lesjoiesducode.fr/emploi/senior-software-architect-spec-driven-agentic-systems-michelin-paris-1278",
    "validThrough": "2027-01-10T23:59:59+00:00",
    "tier": 3
+  },
+  {
+   "title": "Développeur FullStack Go",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/developpeur-fullstack-go-ovhcloud-roubaix-1446",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Développeur Backend Python",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/developpeur-backend-python-ovhcloud-roubaix-1445",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer Billing",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-billing-ovhcloud-roubaix-1444",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1442",
+   "validThrough": null,
+   "tier": 4
   },
   {
    "title": "Développeur Golang - Technical Offering",
@@ -232,14 +272,6 @@
    "company": "OVHcloud",
    "city": "Brest",
    "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-paris-1409",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Engineer",
-   "company": "OVHcloud",
-   "city": "Brest",
-   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-brest-1410",
    "validThrough": null,
    "tier": 4
   },

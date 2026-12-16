@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-13T16:34:37Z",
+ "updated": "2026-12-16T10:09:54Z",
  "memes": [
+  {
+   "title": "Qu'est-ce qui pourrait mal se passer ?",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-deploiement-23-decembre-saruman-chosen-death.jpg",
+   "url": "https://lesjoiesducode.fr/meme-deploiement-23-decembre-saruman-chosen-death-developpeur",
+   "alt": "Saruman au regard menaçant, la prod, quand l'équipe a choisi le 23 décembre pour déployer les dernières features de l'année",
+   "boss": false
+  },
+  {
+   "title": "C'est donc ça l'effet papillon ?",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-typo-message-erreur-tests-mr-bean-gta.jpg",
+   "url": "https://lesjoiesducode.fr/meme-typo-message-erreur-tests-mr-bean-gta-developpeur",
+   "alt": "Mr Bean version GTA San Andreas, l'air perplexe, quand corriger une typo dans un message d'erreur fait échouer 14 tests",
+   "boss": false
+  },
   {
    "title": "Tout est sous contrôle",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-page-maintenance-panne-prod-naked-gun.jpg",
@@ -684,20 +698,6 @@
    "title": "LÂCHE CE CLAVIER TOUT DE SUITE",
    "image": "https://lesjoiesducode.fr/content/052/goto-allright-gentlemen.jpg",
    "url": "https://lesjoiesducode.fr/meme-goto-allright-gentlemen",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "Vous avez une nouvelle pull request !",
-   "image": "https://lesjoiesducode.fr/content/052/pull-request-marche-arriere.jpg",
-   "url": "https://lesjoiesducode.fr/pull-request-meme-marche-arriere",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "npm install",
-   "image": "https://lesjoiesducode.fr/content/052/node_modules-olive-js.jpg",
-   "url": "https://lesjoiesducode.fr/meme-node-modules-javascript-npm-install-huile-olive",
    "alt": "",
    "boss": false
   },
