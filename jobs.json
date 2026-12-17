@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:09:07Z",
+ "updated": "2026-12-17T14:39:56Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -12,19 +12,19 @@
    "featured": true
   },
   {
-   "title": "Senior ML / AI Engineer - Team Data",
-   "company": "Winamax",
-   "city": "Paris",
-   "url": "https://lesjoiesducode.fr/emploi/senior-ml-ai-engineer-team-data-winamax-paris-379",
-   "validThrough": "2027-01-13T23:59:59+00:00",
-   "tier": 1
-  },
-  {
    "title": "STAGE Fullstack - Moteur d'agrégation de statistiques joueur",
    "company": "Winamax",
    "city": "France",
    "url": "https://lesjoiesducode.fr/emploi/stage-fullstack-moteur-d-agregation-de-statistiques-joueur-winamax-1438",
    "validThrough": null,
+   "tier": 1
+  },
+  {
+   "title": "Senior ML / AI Engineer - Team Data",
+   "company": "Winamax",
+   "city": "Paris",
+   "url": "https://lesjoiesducode.fr/emploi/senior-ml-ai-engineer-team-data-winamax-paris-379",
+   "validThrough": "2027-01-13T23:59:59+00:00",
    "tier": 1
   },
   {
@@ -36,18 +36,18 @@
    "tier": 1
   },
   {
-   "title": "Intermediate Fullstack Developer",
-   "company": "Skello",
-   "city": "Paris",
-   "url": "https://lesjoiesducode.fr/emploi/intermediate-fullstack-developer-skello-paris-1348",
-   "validThrough": null,
-   "tier": 2
-  },
-  {
    "title": "Engineering Manager Cloud (Infra)",
    "company": "Skello",
    "city": "Paris",
    "url": "https://lesjoiesducode.fr/emploi/engineering-manager-cloud-infra-skello-paris-1347",
+   "validThrough": null,
+   "tier": 2
+  },
+  {
+   "title": "Intermediate Fullstack Developer",
+   "company": "Skello",
+   "city": "Paris",
+   "url": "https://lesjoiesducode.fr/emploi/intermediate-fullstack-developer-skello-paris-1348",
    "validThrough": null,
    "tier": 2
   },
@@ -76,10 +76,10 @@
    "tier": 3
   },
   {
-   "title": "Développeur FullStack Go",
+   "title": "Site Reliability Engineer - CBA Scale",
    "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/developpeur-fullstack-go-ovhcloud-roubaix-1446",
+   "city": "Cesson-Sévigné",
+   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-cba-scale-ovhcloud-cesson-sevigne-1451",
    "validThrough": null,
    "tier": 4
   },
@@ -88,6 +88,14 @@
    "company": "OVHcloud",
    "city": "Roubaix",
    "url": "https://lesjoiesducode.fr/emploi/developpeur-backend-python-ovhcloud-roubaix-1445",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Développeur FullStack Go",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/developpeur-fullstack-go-ovhcloud-roubaix-1446",
    "validThrough": null,
    "tier": 4
   },
@@ -132,6 +140,14 @@
    "tier": 4
   },
   {
+   "title": "Stage - Développeur Fullstack - CRM & AI Solutions",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/stage-developpeur-fullstack-crm-ai-solutions-ovhcloud-roubaix-1421",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
    "title": "Software Engineer Senior - Network Orchestration",
    "company": "OVHcloud",
    "city": "Cesson-Sévigné",
@@ -148,10 +164,18 @@
    "tier": 4
   },
   {
-   "title": "Stage - Développeur Fullstack - CRM & AI Solutions",
+   "title": "Software Engineer",
    "company": "OVHcloud",
    "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/stage-developpeur-fullstack-crm-ai-solutions-ovhcloud-roubaix-1421",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1412",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Brest",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-paris-1409",
    "validThrough": null,
    "tier": 4
   },
@@ -164,10 +188,50 @@
    "tier": 4
   },
   {
+   "title": "Technical Community Engineer",
+   "company": "OVHcloud",
+   "city": "Brest",
+   "url": "https://lesjoiesducode.fr/emploi/technical-community-engineer-ovhcloud-lyon-1402",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Site Reliability Engineer - Compute",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-compute-ovhcloud-roubaix-1400",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Developer - Content Factory",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/software-developer-content-factory-ovhcloud-bordeaux-1397",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Developer",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/software-developer-ovhcloud-paris-1395",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
    "title": "Site Reliability Engineer - Object Storage",
    "company": "OVHcloud",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-object-storage-ovhcloud-paris-1392",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Senior Platform Engineer / SRE - OpenStack",
+   "company": "OVHcloud",
+   "city": "Cesson-Sévigné",
+   "url": "https://lesjoiesducode.fr/emploi/senior-platform-engineer-sre-openstack-ovhcloud-croix-1394",
    "validThrough": null,
    "tier": 4
   },
@@ -196,10 +260,26 @@
    "tier": 4
   },
   {
-   "title": "Site Reliability Engineer IAM",
+   "title": "Software Developer Android",
    "company": "OVHcloud",
    "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-iam-ovhcloud-brest-1375",
+   "url": "https://lesjoiesducode.fr/emploi/software-developer-android-ovhcloud-bordeaux-1383",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Développeur Backend Senior Go - Customer Information System & KYC/KYB",
+   "company": "OVHcloud",
+   "city": "Lyon",
+   "url": "https://lesjoiesducode.fr/emploi/developpeur-backend-senior-go-customer-information-system-kyc-kyb-1384",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Developer iOS",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/software-developer-ios-ovhcloud-bordeaux-1382",
    "validThrough": null,
    "tier": 4
   },
@@ -212,6 +292,22 @@
    "tier": 4
   },
   {
+   "title": "Site Reliability Engineer IAM",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-iam-ovhcloud-brest-1375",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Stage - Software Engineer",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-ovhcloud-bordeaux-1372",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
    "title": "Data Engineer",
    "company": "OVHcloud",
    "city": "Bordeaux",
@@ -220,10 +316,42 @@
    "tier": 4
   },
   {
-   "title": "Fullstack Engineer - Public Cloud",
+   "title": "Stage - Software Engineer",
    "company": "OVHcloud",
    "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/fullstack-engineer-public-cloud-ovhcloud-nantes-1365",
+   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-ovhcloud-bordeaux-1371",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Stage Software Engineer",
+   "company": "OVHcloud",
+   "city": "Brest",
+   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-ovhcloud-brest-1368",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "OVHcloud",
+   "city": "Cesson-Sévigné",
+   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-ovhcloud-cesson-sevigne-1363",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "OVHcloud",
+   "city": "Cesson-Sévigné",
+   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-ovhcloud-cesson-sevigne-1364",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Senior Développeur Back-end IAM",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/senior-developpeur-back-end-iam-ovhcloud-brest-1360",
    "validThrough": null,
    "tier": 4
   },
@@ -244,146 +372,10 @@
    "tier": 4
   },
   {
-   "title": "Senior Développeur Back-end IAM",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/senior-developpeur-back-end-iam-ovhcloud-brest-1360",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
    "title": "Senior Développeur Go / API Platform",
    "company": "OVHcloud",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/senior-developpeur-go-api-platform-ovhcloud-cesson-sevigne-1356",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Technical Community Engineer",
-   "company": "OVHcloud",
-   "city": "Brest",
-   "url": "https://lesjoiesducode.fr/emploi/technical-community-engineer-ovhcloud-lyon-1402",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Engineer",
-   "company": "OVHcloud",
-   "city": "Brest",
-   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-paris-1409",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Site Reliability Engineer - Compute",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-compute-ovhcloud-roubaix-1400",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Senior Platform Engineer / SRE - OpenStack",
-   "company": "OVHcloud",
-   "city": "Cesson-Sévigné",
-   "url": "https://lesjoiesducode.fr/emploi/senior-platform-engineer-sre-openstack-ovhcloud-croix-1394",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Developer - Content Factory",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-content-factory-ovhcloud-bordeaux-1397",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Developer",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-ovhcloud-paris-1395",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Engineer",
-   "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1413",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Engineer",
-   "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1412",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Engineer",
-   "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1411",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Developer iOS",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-ios-ovhcloud-bordeaux-1382",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Developer Android",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-android-ovhcloud-bordeaux-1383",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Développeur Backend Senior Go - Customer Information System & KYC/KYB",
-   "company": "OVHcloud",
-   "city": "Lyon",
-   "url": "https://lesjoiesducode.fr/emploi/developpeur-backend-senior-go-customer-information-system-kyc-kyb-1384",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Stage Software Engineer",
-   "company": "OVHcloud",
-   "city": "Brest",
-   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-ovhcloud-brest-1368",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Site Reliability Engineering",
-   "company": "OVHcloud",
-   "city": "Paris",
-   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineering-ovhcloud-paris-1369",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Stage - Software Engineer",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-ovhcloud-bordeaux-1371",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Stage - Software Engineer",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-ovhcloud-bordeaux-1372",
    "validThrough": null,
    "tier": 4
   },
@@ -404,26 +396,34 @@
    "tier": 4
   },
   {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1413",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1411",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Site Reliability Engineering",
+   "company": "OVHcloud",
+   "city": "Paris",
+   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineering-ovhcloud-paris-1369",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
    "title": "Software Engineer - Network Observability",
    "company": "OVHcloud",
    "city": "Paris",
    "url": "https://lesjoiesducode.fr/emploi/software-engineer-network-observability-ovhcloud-paris-1357",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Site Reliability Engineer",
-   "company": "OVHcloud",
-   "city": "Cesson-Sévigné",
-   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-ovhcloud-cesson-sevigne-1363",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Site Reliability Engineer",
-   "company": "OVHcloud",
-   "city": "Cesson-Sévigné",
-   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-ovhcloud-cesson-sevigne-1364",
    "validThrough": null,
    "tier": 4
   },
@@ -476,26 +476,26 @@
    "tier": 5
   },
   {
-   "title": "SecOps Engineer - F/M",
+   "title": "Head of Engineering F/M",
    "company": "Betclic Group",
    "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/secops-engineer-betclic-group-bordeaux-1434",
-   "validThrough": null,
+   "url": "https://lesjoiesducode.fr/emploi/head-of-engineering-betclic-group-bordeaux-1252",
+   "validThrough": "2027-01-16T23:59:59+00:00",
    "tier": 6
   },
   {
-   "title": "PhD Researcher – AI & Platform Scalability F/M",
+   "title": "Software Architect F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/software-architect-betclic-group-bordeaux-1265",
+   "validThrough": "2027-01-16T23:59:59+00:00",
+   "tier": 6
+  },
+  {
+   "title": "Doctorant-e CIFRE – AI & Platform Scalability F/M",
    "company": "Betclic Group",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/phd-researcher-ai-platform-scalability-betclic-group-bordeaux-1433",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Data Platform Engineering Manager",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/data-platform-engineering-manager-betclic-group-bordeaux-1432",
    "validThrough": null,
    "tier": 6
   },
@@ -504,6 +504,14 @@
    "company": "Betclic Group",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/ai-platform-engineer-betclic-group-bordeaux-1431",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "Data Platform Engineering Manager",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/data-platform-engineering-manager-betclic-group-bordeaux-1432",
    "validThrough": null,
    "tier": 6
   },
@@ -520,6 +528,86 @@
    "company": "Betclic Group",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/staff-software-engineer-betclic-group-bordeaux-1325",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "SRE DevOps & Cloud F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/sre-devops-cloud-betclic-group-bordeaux-1304",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "Senior Software Engineer Developer Experience F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/senior-software-engineer-developer-experience-betclic-group-bordeaux-1263",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "Senior GenAI Cloud Engineer F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/senior-genai-cloud-engineer-betclic-group-bordeaux-1262",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "Head of Quality Engineering Strategy F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/head-of-quality-engineering-strategy-betclic-group-bordeaux-1253",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "Modern Workplace Engineer F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/modern-workplace-engineer-betclic-group-bordeaux-1254",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "Cybersecurity Engineer – Data & Betting Platforms F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/cybersecurity-engineer-data-betting-platforms-betclic-group-bordeaux-1248",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "Engineering Manager F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/engineering-manager-betclic-group-bordeaux-1250",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "Cybersecurity Engineer - Authentication, Identity & Payments F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/cybersecurity-engineer-authentication-identity-payments-betclic-group-1247",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "AI-Augmented Data Engineer F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/ai-augmented-data-engineer-betclic-group-bordeaux-1245",
+   "validThrough": null,
+   "tier": 6
+  },
+  {
+   "title": "SecOps Engineer - F/M",
+   "company": "Betclic Group",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/secops-engineer-betclic-group-bordeaux-1434",
    "validThrough": null,
    "tier": 6
   },
@@ -544,94 +632,6 @@
    "company": "Betclic Group",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/stage-data-engineer-betclic-group-bordeaux-1268",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Software Architect F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/software-architect-betclic-group-bordeaux-1265",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Senior Software Engineer Developer Experience F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/senior-software-engineer-developer-experience-betclic-group-bordeaux-1263",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Senior GenAI Cloud Engineer F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/senior-genai-cloud-engineer-betclic-group-bordeaux-1262",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Modern Workplace Engineer F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/modern-workplace-engineer-betclic-group-bordeaux-1254",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Head of Engineering F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/head-of-engineering-betclic-group-bordeaux-1252",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Head of Quality Engineering Strategy F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/head-of-quality-engineering-strategy-betclic-group-bordeaux-1253",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Engineering Manager F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/engineering-manager-betclic-group-bordeaux-1250",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Cybersecurity Engineer – Data & Betting Platforms F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/cybersecurity-engineer-data-betting-platforms-betclic-group-bordeaux-1248",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Cybersecurity Engineer - Authentication, Identity & Payments F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/cybersecurity-engineer-authentication-identity-payments-betclic-group-1247",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "AI-Augmented Data Engineer F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/ai-augmented-data-engineer-betclic-group-bordeaux-1245",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "SRE DevOps & Cloud F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/sre-devops-cloud-betclic-group-bordeaux-1304",
    "validThrough": null,
    "tier": 6
   }
