@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:09:00Z",
+ "updated": "2026-12-18T23:30:33Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -76,6 +76,22 @@
    "tier": 3
   },
   {
+   "title": "Stage - IA OPS - Dev web full stack",
+   "company": "OVHcloud",
+   "city": "Nantes",
+   "url": "https://lesjoiesducode.fr/emploi/stage-ia-ops-dev-web-full-stack-ovhcloud-nantes-1422",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "company": "OVHcloud",
+   "city": "Paris",
+   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-ovhcloud-paris-1469",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
    "title": "Site Reliability Engineer - CBA Scale",
    "company": "OVHcloud",
    "city": "Cesson-Sévigné",
@@ -132,14 +148,6 @@
    "tier": 4
   },
   {
-   "title": "Stage - IA OPS - Dev web full stack",
-   "company": "OVHcloud",
-   "city": "Nantes",
-   "url": "https://lesjoiesducode.fr/emploi/stage-ia-ops-dev-web-full-stack-ovhcloud-nantes-1422",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
    "title": "Stage - Développeur Fullstack - CRM & AI Solutions",
    "company": "OVHcloud",
    "city": "Roubaix",
@@ -160,14 +168,6 @@
    "company": "OVHcloud",
    "city": "Paris",
    "url": "https://lesjoiesducode.fr/emploi/software-developer-ovhcloud-paris-1419",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Engineer",
-   "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1412",
    "validThrough": null,
    "tier": 4
   },
@@ -276,14 +276,6 @@
    "tier": 4
   },
   {
-   "title": "Software Developer iOS",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-ios-ovhcloud-bordeaux-1382",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
    "title": "Site Reliability Engineer - Network Public Cloud",
    "company": "OVHcloud",
    "city": "Brest",
@@ -296,14 +288,6 @@
    "company": "OVHcloud",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-iam-ovhcloud-brest-1375",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Stage - Software Engineer",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-ovhcloud-bordeaux-1372",
    "validThrough": null,
    "tier": 4
   },
@@ -336,14 +320,6 @@
    "company": "OVHcloud",
    "city": "Cesson-Sévigné",
    "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-ovhcloud-cesson-sevigne-1364",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Senior Développeur Back-end IAM",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/senior-developpeur-back-end-iam-ovhcloud-brest-1360",
    "validThrough": null,
    "tier": 4
   },
@@ -384,22 +360,6 @@
    "company": "OVHcloud",
    "city": "Paris",
    "url": "https://lesjoiesducode.fr/emploi/frontend-software-engineer-web-data-analytics-ovhcloud-paris-1355",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Engineer",
-   "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1413",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Engineer",
-   "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/software-engineer-ovhcloud-roubaix-1411",
    "validThrough": null,
    "tier": 4
   },
@@ -544,14 +504,6 @@
    "company": "Betclic Group",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/senior-genai-cloud-engineer-betclic-group-bordeaux-1262",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Head of Quality Engineering Strategy F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/head-of-quality-engineering-strategy-betclic-group-bordeaux-1253",
    "validThrough": null,
    "tier": 6
   },

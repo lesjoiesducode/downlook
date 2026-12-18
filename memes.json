@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-16T10:09:54Z",
+ "updated": "2026-12-18T23:31:15Z",
  "memes": [
+  {
+   "title": "Bon ben je clique sur Autoriser",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-claude-permission-commande-inconnue-kurt-angle.jpg",
+   "url": "https://lesjoiesducode.fr/meme-claude-permission-commande-inconnue-kurt-angle-developpeur",
+   "alt": "Kurt Angle au regard fixe et au sourire crispé, quand Claude demande la permission de lancer une commande jamais vue",
+   "boss": false
+  },
   {
    "title": "Qu'est-ce qui pourrait mal se passer ?",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-deploiement-23-decembre-saruman-chosen-death.jpg",
@@ -691,13 +698,6 @@
    "title": "Et puis quoi encore ?",
    "image": "https://lesjoiesducode.fr/content/052/are-you-two-friends-devs-windev.jpg",
    "url": "https://lesjoiesducode.fr/are-you-two-friends-devs-meme-windev",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "LÂCHE CE CLAVIER TOUT DE SUITE",
-   "image": "https://lesjoiesducode.fr/content/052/goto-allright-gentlemen.jpg",
-   "url": "https://lesjoiesducode.fr/meme-goto-allright-gentlemen",
    "alt": "",
    "boss": false
   },
