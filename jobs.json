@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:39:56Z",
+ "updated": "2026-12-18T02:09:00Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -36,10 +36,10 @@
    "tier": 1
   },
   {
-   "title": "Engineering Manager Cloud (Infra)",
+   "title": "Senior Software Engineer (AI Project)",
    "company": "Skello",
    "city": "Paris",
-   "url": "https://lesjoiesducode.fr/emploi/engineering-manager-cloud-infra-skello-paris-1347",
+   "url": "https://lesjoiesducode.fr/emploi/senior-software-engineer-ai-project-skello-paris-1035",
    "validThrough": null,
    "tier": 2
   },
@@ -48,7 +48,15 @@
    "company": "Skello",
    "city": "Paris",
    "url": "https://lesjoiesducode.fr/emploi/intermediate-fullstack-developer-skello-paris-1348",
-   "validThrough": null,
+   "validThrough": "2027-01-16T23:59:59+00:00",
+   "tier": 2
+  },
+  {
+   "title": "Engineering Manager Cloud (Infra)",
+   "company": "Skello",
+   "city": "Paris",
+   "url": "https://lesjoiesducode.fr/emploi/engineering-manager-cloud-infra-skello-paris-1347",
+   "validThrough": "2027-01-16T23:59:59+00:00",
    "tier": 2
   },
   {
@@ -57,14 +65,6 @@
    "city": "Télétravail",
    "url": "https://lesjoiesducode.fr/emploi/senior-software-engineer-ai-project-full-remote-skello-paris-1036",
    "validThrough": null,
-   "tier": 2
-  },
-  {
-   "title": "Senior Software Engineer (AI Project)",
-   "company": "Skello",
-   "city": "Paris",
-   "url": "https://lesjoiesducode.fr/emploi/senior-software-engineer-ai-project-skello-paris-1035",
-   "validThrough": "2026-12-17T23:59:59+00:00",
    "tier": 2
   },
   {
@@ -312,14 +312,6 @@
    "company": "OVHcloud",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/data-engineer-ovhcloud-lyon-1370",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Stage - Software Engineer",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-ovhcloud-bordeaux-1371",
    "validThrough": null,
    "tier": 4
   },
