@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:30:33Z",
+ "updated": "2026-12-19T08:39:52Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -164,14 +164,6 @@
    "tier": 4
   },
   {
-   "title": "Software Developer",
-   "company": "OVHcloud",
-   "city": "Paris",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-ovhcloud-paris-1419",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
    "title": "Software Engineer",
    "company": "OVHcloud",
    "city": "Brest",
@@ -296,14 +288,6 @@
    "company": "OVHcloud",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/data-engineer-ovhcloud-lyon-1370",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Stage Software Engineer",
-   "company": "OVHcloud",
-   "city": "Brest",
-   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-ovhcloud-brest-1368",
    "validThrough": null,
    "tier": 4
   },
