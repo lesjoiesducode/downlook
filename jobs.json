@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:39:52Z",
+ "updated": "2026-12-21T19:35:49Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -84,14 +84,6 @@
    "tier": 4
   },
   {
-   "title": "Site Reliability Engineer",
-   "company": "OVHcloud",
-   "city": "Paris",
-   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-ovhcloud-paris-1469",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
    "title": "Site Reliability Engineer - CBA Scale",
    "company": "OVHcloud",
    "city": "Cesson-Sévigné",
@@ -144,14 +136,6 @@
    "company": "OVHcloud",
    "city": "Roubaix",
    "url": "https://lesjoiesducode.fr/emploi/stage-aiops-observability-engineer-ovhcloud-roubaix-1423",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Stage - Développeur Fullstack - CRM & AI Solutions",
-   "company": "OVHcloud",
-   "city": "Roubaix",
-   "url": "https://lesjoiesducode.fr/emploi/stage-developpeur-fullstack-crm-ai-solutions-ovhcloud-roubaix-1421",
    "validThrough": null,
    "tier": 4
   },
@@ -412,14 +396,6 @@
    "tier": 5
   },
   {
-   "title": "Head of Engineering F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/head-of-engineering-betclic-group-bordeaux-1252",
-   "validThrough": "2027-01-16T23:59:59+00:00",
-   "tier": 6
-  },
-  {
    "title": "Software Architect F/M",
    "company": "Betclic Group",
    "city": "Bordeaux",
@@ -544,14 +520,6 @@
    "company": "Betclic Group",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-flutter-betclic-group-bordeaux-1272",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "Stage - Software Engineer Backend",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/stage-software-engineer-backend-betclic-group-bordeaux-1271",
    "validThrough": null,
    "tier": 6
   },
