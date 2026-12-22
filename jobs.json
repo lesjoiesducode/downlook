@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:35:49Z",
+ "updated": "2026-12-22T21:34:49Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -394,6 +394,14 @@
    "url": "https://lesjoiesducode.fr/emploi/developpeur-django-commissariat-au-numerique-de-defense-cnd-le-kremlin-1074",
    "validThrough": null,
    "tier": 5
+  },
+  {
+   "title": "Ingénieur Développement Java/C++ en environnement Cloud",
+   "company": "Dassault Systèmes",
+   "city": "Vélizy-Villacoublay",
+   "url": "https://lesjoiesducode.fr/emploi/ingenieur-developpement-java-c-en-environnement-cloud-dassault-1463",
+   "validThrough": "2027-01-29T23:59:59+00:00",
+   "tier": 6
   },
   {
    "title": "Software Architect F/M",

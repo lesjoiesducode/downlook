@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-18T23:31:15Z",
+ "updated": "2026-12-22T21:35:25Z",
  "memes": [
+  {
+   "title": "C'est sûrement trois fois rien",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-vacances-noel-certificat-ssl-oubli.jpg",
+   "url": "https://lesjoiesducode.fr/meme-vacances-noel-certificat-ssl-oubli-developpeur",
+   "alt": "Mon Oncle Charlie : un dev part en vacances de Noël en oubliant le certificat SSL qui expire le 26 décembre",
+   "boss": false
+  },
   {
    "title": "Bon ben je clique sur Autoriser",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-claude-permission-commande-inconnue-kurt-angle.jpg",
@@ -691,13 +698,6 @@
    "title": "Il a cru quoi lui ?!!",
    "image": "https://lesjoiesducode.fr/content/052/gillette-ds-store-gitignore.jpg",
    "url": "https://lesjoiesducode.fr/gillette-ds-store-gitignore-meme",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "Et puis quoi encore ?",
-   "image": "https://lesjoiesducode.fr/content/052/are-you-two-friends-devs-windev.jpg",
-   "url": "https://lesjoiesducode.fr/are-you-two-friends-devs-meme-windev",
    "alt": "",
    "boss": false
   },
