@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T21:35:25Z",
+ "updated": "2026-12-24T15:08:20Z",
  "memes": [
+  {
+   "title": "J'étais juste venu pour la bûche",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-repas-famille-informatique-homelander.jpg",
+   "url": "https://lesjoiesducode.fr/meme-repas-famille-informatique-homelander-developpeur",
+   "alt": "Homelander, le regard noir, quand on lui dit 'tiens, toi qui es dans l’informatique' en plein repas de famille",
+   "boss": false
+  },
   {
    "title": "C'est sûrement trois fois rien",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-vacances-noel-certificat-ssl-oubli.jpg",
@@ -691,13 +698,6 @@
    "title": "Eh ouais",
    "image": "https://lesjoiesducode.fr/content/052/monde-si-devs-mep-vendredi.jpg",
    "url": "https://lesjoiesducode.fr/monde-si-devs-mep-vendredi-meme",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "Il a cru quoi lui ?!!",
-   "image": "https://lesjoiesducode.fr/content/052/gillette-ds-store-gitignore.jpg",
-   "url": "https://lesjoiesducode.fr/gillette-ds-store-gitignore-meme",
    "alt": "",
    "boss": false
   },
