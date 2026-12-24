@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:07:39Z",
+ "updated": "2026-12-24T20:39:12Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -58,6 +58,22 @@
    "url": "https://lesjoiesducode.fr/emploi/senior-software-architect-spec-driven-agentic-systems-michelin-paris-1278",
    "validThrough": "2027-01-10T23:59:59+00:00",
    "tier": 3
+  },
+  {
+   "title": "Architect Network Functions",
+   "company": "OVHcloud",
+   "city": "Roubaix",
+   "url": "https://lesjoiesducode.fr/emploi/architect-network-functions-ovhcloud-roubaix-1482",
+   "validThrough": null,
+   "tier": 4
+  },
+  {
+   "title": "Software Engineer VPC",
+   "company": "OVHcloud",
+   "city": "Bordeaux",
+   "url": "https://lesjoiesducode.fr/emploi/software-engineer-vpc-ovhcloud-bordeaux-1481",
+   "validThrough": null,
+   "tier": 4
   },
   {
    "title": "Data Engineer - Core Business Applications",
