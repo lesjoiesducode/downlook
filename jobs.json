@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:33:52Z",
+ "updated": "2026-12-27T08:36:08Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -268,22 +268,6 @@
    "tier": 4
   },
   {
-   "title": "Site Reliability Engineer - Network Public Cloud",
-   "company": "OVHcloud",
-   "city": "Brest",
-   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-network-public-cloud-ovhcloud-cesson-sevigne-1376",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Site Reliability Engineer IAM",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/site-reliability-engineer-iam-ovhcloud-brest-1375",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
    "title": "Data Engineer",
    "company": "OVHcloud",
    "city": "Bordeaux",
@@ -312,14 +296,6 @@
    "company": "OVHcloud",
    "city": "Lyon",
    "url": "https://lesjoiesducode.fr/emploi/software-developer-ovhcloud-lyon-1362",
-   "validThrough": null,
-   "tier": 4
-  },
-  {
-   "title": "Software Developer - Data Security",
-   "company": "OVHcloud",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/software-developer-data-security-ovhcloud-bordeaux-1358",
    "validThrough": null,
    "tier": 4
   },
