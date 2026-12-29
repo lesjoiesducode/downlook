@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-24T15:08:20Z",
+ "updated": "2026-12-29T16:01:17Z",
  "memes": [
+  {
+   "title": "Enfin un peu de challenge",
+   "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-bug-claude-3-tentatives-worthy-opponent.jpg",
+   "url": "https://lesjoiesducode.fr/meme-bug-claude-3-tentatives-worthy-opponent-developpeur",
+   "alt": "Tai Lung ravi de trouver enfin un adversaire à sa taille, quand Claude n'arrive pas à corriger un bug au bout de 3 tentatives",
+   "boss": false
+  },
   {
    "title": "J'étais juste venu pour la bûche",
    "image": "https://lesjoiesducode.fr/wp-content/uploads/2026/12/meme-repas-famille-informatique-homelander.jpg",
@@ -691,13 +698,6 @@
    "title": "aled.",
    "image": "https://lesjoiesducode.fr/content/052/loups-dev-senior-explications-bug.jpg",
    "url": "https://lesjoiesducode.fr/loups-dev-senior-explications-bug",
-   "alt": "",
-   "boss": false
-  },
-  {
-   "title": "Eh ouais",
-   "image": "https://lesjoiesducode.fr/content/052/monde-si-devs-mep-vendredi.jpg",
-   "url": "https://lesjoiesducode.fr/monde-si-devs-mep-vendredi-meme",
    "alt": "",
    "boss": false
   },

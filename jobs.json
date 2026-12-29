@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:36:08Z",
+ "updated": "2026-12-29T16:00:29Z",
  "source": "https://lesjoiesducode.fr/job_offer-sitemap.xml",
  "jobs": [
   {
@@ -440,14 +440,6 @@
    "company": "Betclic Group",
    "city": "Bordeaux",
    "url": "https://lesjoiesducode.fr/emploi/staff-software-engineer-betclic-group-bordeaux-1325",
-   "validThrough": null,
-   "tier": 6
-  },
-  {
-   "title": "SRE DevOps & Cloud F/M",
-   "company": "Betclic Group",
-   "city": "Bordeaux",
-   "url": "https://lesjoiesducode.fr/emploi/sre-devops-cloud-betclic-group-bordeaux-1304",
    "validThrough": null,
    "tier": 6
   },
